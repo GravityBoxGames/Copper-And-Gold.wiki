@@ -1,9 +1,15 @@
-# 🛡️ About the Mod
+# Welcome to the Enhanced Copper & Gold Mod Wiki !
 This is the official wiki for the **Enhanced Copper and Gold Mod**, a Minecraft Java expansion that introduces new copper and gold-based resources and decorative blocks while staying true to vanilla mechanics.
+
+![CopperAndGold_Visual](https://github.com/user-attachments/assets/e6289034-a36b-4693-9c4e-9d43723418ad)
+
+##  🛡️ About the Mod
 
 This mod **enhances the copper oxidation system**, adds new crafting materials like oxidized ingots and nuggets, and **expands building possibilities** with new copper and gold-based decorations such as chains, lanterns, bars, and grates.
 
-# 🎯 Main Features & Goals
+<br>
+
+## 🎯 Main Features & Goals
 ✅ **Expanded Material Progression** – Introduces exposed, weathered, and oxidized copper ingots and nuggets, allowing for a more immersive copper crafting experience.
 
 ✅ **More Decorative Blocks** – Craft gold and copper chains, lanterns, bars, and grates, each with oxidation stages that progress over time, just like vanilla copper.
@@ -18,5 +24,11 @@ This mod **enhances the copper oxidation system**, adds new crafting materials l
 
 You can explore this wiki for crafting recipes, mechanics, and compatibility details! 🏗️✨
 If you want to go even further, you can download the [Enhanced Armor And Tools](https://www.curseforge.com/minecraft/mc-mods/enhanced-armor-tools) mod to unlock new types of armor and tools made from copper and more!
+
+<br>
+
+## 📜 Table Of Content
+* Item list, gameplay & stats
+* Crafting Recipe
 
 Let me know if you'd like any refinements! 😊

@@ -34,3 +34,15 @@ If you want to go even further, you can download the [Enhanced Armor And Tools](
 * [Known Issues](https://github.com/GravityBoxGames/Copper-And-Gold/wiki/Known-Issues)
 
 Let me know if you'd like any refinements! 😊
+
+<br>
+
+## 🖼️ Inspirations
+![Inspi 1](https://github.com/user-attachments/assets/cc4dc643-4a38-4c4a-86aa-080f6d5e8896)
+
+<br>
+
+![Inspi 2](https://github.com/user-attachments/assets/21454a5a-8e03-4a0b-bae8-9e0ff3b578c9)
+
+
+<br>

@@ -28,8 +28,9 @@ If you want to go even further, you can download the [Enhanced Armor And Tools](
 <br>
 
 ## 📜 Table Of Content
-* [Item list, gameplay & stats]() TO UPDATE
-* [Crafting Recipe]() TO UPDATE
+* [Item list, gameplay & stats](https://github.com/GravityBoxGames/Copper-And-Gold/wiki/Item-List-&-Gameplay)
+* [Crafting Recipe](https://github.com/GravityBoxGames/Copper-And-Gold/wiki/Crafting-Recipes)
+* [Advancements](https://github.com/GravityBoxGames/Copper-And-Gold/wiki/Advancements)
 * [Install & Compatibility](https://github.com/GravityBoxGames/Copper-And-Gold/wiki/Install-&-Compatibility)
 * [Known Issues](https://github.com/GravityBoxGames/Copper-And-Gold/wiki/Known-Issues)
 
